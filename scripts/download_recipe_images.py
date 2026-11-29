@@ -69,6 +69,7 @@ RECIPES = {
     "kek-burtuqal":          "orange cake homemade",
     "kek-shamwah":           "chiffon sponge cake",
     "kek-shokolah":          "chocolate cake homemade",
+    "kek-tamr":              "date pecan cake toffee",
     "kek-vanilla":           "vanilla cake homemade",
     "lahm-biajein-debs":    "lahm bi ajeen pomegranate molasses flatbread",
     "lahm-biajein":         "lahm bi ajeen meat pizza flatbread",
@@ -81,6 +82,7 @@ RECIPES = {
     "milfeh":                "mille feuille pastry cream",
     "mitabbaq":              "mitabbaq eggplant tomato stew",
     "mujaddara":             "mujaddara lentils rice",
+    "riz-bi-ful":            "rice fava beans pilaf",
     "riz-bi-halib":          "rice pudding milk dessert",
     "riz-ozbeki":            "uzbek rice pilaf meat raisins",
     "sahlab":                "sahlab hot milk drink",
@@ -126,6 +128,8 @@ TAGS = {
     "شوربة":          "soup bowl warm",
     "بزاليا":         "green peas dish",
     "بامية":           "okra stew",
+    "تمر":             "dates fruit",
+    "فول":             "fava beans dish",
 }
 
 # ---------------------------------------------------------------------------

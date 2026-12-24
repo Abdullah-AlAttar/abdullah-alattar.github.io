@@ -54,6 +54,7 @@ RECIPES = {
     "basbousa-burtuqal":     "basbousa semolina cake syrup",
     "basbousa-qashta":       "basbousa cream semolina cake",
     "basbousa-sada":         "semolina cake Middle Eastern",
+    "batata-bmara2a-baida":  "potato meat white stew",
     "bazalia-bmara2a":       "peas meat stew",
     "burghul-banadora":      "bulgur tomato pilaf",
     "daqous":                "saudi daqous tomato chili sauce dip",
